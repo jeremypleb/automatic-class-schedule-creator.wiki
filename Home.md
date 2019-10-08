@@ -24,3 +24,7 @@ The frontend would be in Javascript, probably within an Angular or react framewo
 * Jake Lee
 * Jacob Rohde
 * Brian Wheelhouse	
+
+## Resources
+Frontend Mockup (link to lucidchart- you'll need a student account to edit)
+https://www.lucidchart.com/invitations/accept/d518f126-f6d9-404d-833c-6c477be28abd
