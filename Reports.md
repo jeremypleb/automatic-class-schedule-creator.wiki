@@ -1,3 +1,4 @@
 - [9/28](https://docs.google.com/spreadsheets/d/1keuYz8r3Lv2MsdDqoOolF6J6LTZJcOyAOEYJcYno5LE/edit?usp=sharing)
 - [10/5](https://docs.google.com/spreadsheets/d/1hSazprVp_P7nWz8rJG27xl4Fs9NSoZbVuvFpHQDGScs/edit?usp=sharing)
 - [10/12](https://docs.google.com/spreadsheets/d/1Q_fGVR7Ier7dxHJSGv9dNfvR1xyobBPdWPyWBdiKZGQ/edit?usp=sharing)
+- [10/19](https://docs.google.com/spreadsheets/d/1w1YewCYrT4ngXKyHuUbkq6eKh7FtCwL1UsUFVGq0zKg/edit?usp=sharing)
