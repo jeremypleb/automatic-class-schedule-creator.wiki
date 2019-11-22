@@ -6,3 +6,4 @@
 - [11/2](https://docs.google.com/spreadsheets/d/1H0w7yYhq-C1VLO5UDhg-V1rj5zN-P8JimUdo5ktcDNE/edit?usp=sharing)
 - [11/9](https://docs.google.com/spreadsheets/d/16kkoQSCyQ8uAtwLq7GI7e5s4GODgDgdcFKWeuiI8kLA/edit?usp=sharing)
 - [11/16](https://docs.google.com/spreadsheets/d/1uwyWq5wZCBU1bWvxmHWxP37L1iOAhfvHhctBISfoI7Q/edit?usp=sharing)
+- [11/23](https://docs.google.com/spreadsheets/d/1KpiX1Jdf_Iz3cYrG1iekALCKLXXlfChCf81UOZNkGFA/edit?usp=sharing)
